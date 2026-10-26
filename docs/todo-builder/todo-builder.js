@@ -63,6 +63,7 @@
     { id: "open", label: "목록 열림", description: "할일 목록을 열 때" },
     { id: "closed", label: "목록 닫힘", description: "할일 목록을 닫을 때" },
     { id: "typing", label: "타이핑", description: "키를 누르고 있는 동안" },
+    { id: "remind", label: "할일 알림", description: "설정한 할일 알림 시각이 되었을 때" },
   ]);
   const AUDIO_ACTIONS = Object.freeze(CHARACTER_ACTIONS.filter((action) => action.id !== "default"));
   const DEFAULT_MAIL_TEMPLATE = Object.freeze({

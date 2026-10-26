@@ -61,7 +61,7 @@ test("캐릭터 편집기가 기본정보·행동 구성·미리보기 단계를
 test("실제 PC 앱 액션과 패치 버전 게시 UI를 사용한다", () => {
   const html = read("docs/todo-builder/index.html");
   const source = read("docs/todo-builder/todo-builder.js");
-  for (const action of ["default", "overdue", "delete", "idle", "done", "add", "work", "pause", "timer_done", "open", "closed", "typing"]) {
+  for (const action of ["default", "overdue", "delete", "idle", "done", "add", "work", "pause", "timer_done", "open", "closed", "typing", "remind"]) {
     assert.match(source, new RegExp(`id: "${action}"`));
   }
   assert.match(source, /async function loadPublicationPlan\(\)/);
