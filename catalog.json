@@ -133,6 +133,22 @@
       "createdAt": "2026-10-13T11:40:50",
       "version": 1,
       "assetVersion": 1
+    },
+    {
+      "skinId": "mll3",
+      "name": "스케이트보드 메로롱",
+      "price": 0,
+      "prestige": false,
+      "description": "씽씽 보드타는 메로롱",
+      "localized": {
+        "en": {
+          "name": "skateboard melolon",
+          "description": "Melolon whizzing by on a skateboard"
+        }
+      },
+      "createdAt": "2026-10-13T11:40:50",
+      "version": 1,
+      "assetVersion": 1
     }
   ]
 }
